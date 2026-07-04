@@ -20,6 +20,7 @@ mono-docs-maintenance-platform
 │   ├── concept
 │   ├── design
 │   ├── project-management
+│   ├── ui
 │   ├── architecture
 │   └── release
 │

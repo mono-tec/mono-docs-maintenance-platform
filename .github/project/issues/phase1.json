@@ -1,0 +1,37 @@
+[
+  {
+    "id": "MS-006",
+    "title": "ソリューション作成",
+    "body": "## 概要\r\n\r\nソリューション作成 を実施する。\r\n\r\n## 対応WBS\r\n\r\n- 管理番号: MS-006\r\n- GitHub Label: phase:environment\r\n- Phase: Phase1 : 基盤構築\r\n\r\n## 作業内容\r\n\r\n- [ ] 詳細内容を整理する\r\n- [ ] 実装または検証を行う\r\n- [ ] 動作確認を行う\r\n- [ ] 必要に応じてドキュメントを更新する\r\n\r\n## 備考\r\n\r\n本Issueは project-plan.md のWBS一覧から生成した。",
+    "label": "phase:environment",
+    "milestone": "Phase1 : 基盤構築"
+  },
+  {
+    "id": "MS-007",
+    "title": "Home画面",
+    "body": "## 概要\r\n\r\nHome画面 を実施する。\r\n\r\n## 対応WBS\r\n\r\n- 管理番号: MS-007\r\n- GitHub Label: phase:environment\r\n- Phase: Phase1 : 基盤構築\r\n\r\n## 作業内容\r\n\r\n- [ ] 詳細内容を整理する\r\n- [ ] 実装または検証を行う\r\n- [ ] 動作確認を行う\r\n- [ ] 必要に応じてドキュメントを更新する\r\n\r\n## 備考\r\n\r\n本Issueは project-plan.md のWBS一覧から生成した。",
+    "label": "phase:environment",
+    "milestone": "Phase1 : 基盤構築"
+  },
+  {
+    "id": "MS-008",
+    "title": "共通レイアウト",
+    "body": "## 概要\r\n\r\n共通レイアウト を実施する。\r\n\r\n## 対応WBS\r\n\r\n- 管理番号: MS-008\r\n- GitHub Label: phase:environment\r\n- Phase: Phase1 : 基盤構築\r\n\r\n## 作業内容\r\n\r\n- [ ] 詳細内容を整理する\r\n- [ ] 実装または検証を行う\r\n- [ ] 動作確認を行う\r\n- [ ] 必要に応じてドキュメントを更新する\r\n\r\n## 備考\r\n\r\n本Issueは project-plan.md のWBS一覧から生成した。",
+    "label": "phase:environment",
+    "milestone": "Phase1 : 基盤構築"
+  },
+  {
+    "id": "MS-009",
+    "title": "認証基盤",
+    "body": "## 概要\r\n\r\n認証基盤 を実施する。\r\n\r\n## 対応WBS\r\n\r\n- 管理番号: MS-009\r\n- GitHub Label: phase:environment\r\n- Phase: Phase1 : 基盤構築\r\n\r\n## 作業内容\r\n\r\n- [ ] 詳細内容を整理する\r\n- [ ] 実装または検証を行う\r\n- [ ] 動作確認を行う\r\n- [ ] 必要に応じてドキュメントを更新する\r\n\r\n## 備考\r\n\r\n本Issueは project-plan.md のWBS一覧から生成した。",
+    "label": "phase:environment",
+    "milestone": "Phase1 : 基盤構築"
+  },
+  {
+    "id": "REL-001",
+    "title": "Phase1 リリース作業",
+    "body": "## 概要\r\n\r\nPhase1 リリース作業 を実施する。\r\n\r\n## 対応Phase\r\n\r\n- Phase: Phase1 : 基盤構築\r\n\r\n## リリース確認\r\n\r\n- [ ] 対象WBSの完了確認\r\n- [ ] 動作確認\r\n- [ ] README更新\r\n- [ ] 設計書更新\r\n- [ ] GitHub Repository更新\r\n- [ ] Zenn記事公開要否の判断\r\n- [ ] YouTube動画公開要否の判断\r\n- [ ] GitHub Release作成要否の判断\r\n- [ ] Milestone完了確認\r\n\r\n## 備考\r\n\r\n公開コンテンツの有無は、フェーズ完了時点で判断する。\r\n\r\n本Issueは project-plan.md のフェーズ締めIssue一覧から生成した。",
+    "label": "phase:release",
+    "milestone": "Phase1 : 基盤構築"
+  }
+]

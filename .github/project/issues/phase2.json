@@ -1,0 +1,30 @@
+[
+  {
+    "id": "MS-010",
+    "title": "ディスク管理",
+    "body": "## 概要\r\n\r\nディスク管理 を実施する。\r\n\r\n## 対応WBS\r\n\r\n- 管理番号: MS-010\r\n- GitHub Label: phase:integration\r\n- Phase: Phase2 : 保守機能実装\r\n\r\n## 作業内容\r\n\r\n- [ ] 詳細内容を整理する\r\n- [ ] 実装または検証を行う\r\n- [ ] 動作確認を行う\r\n- [ ] 必要に応じてドキュメントを更新する\r\n\r\n## 備考\r\n\r\n本Issueは project-plan.md のWBS一覧から生成した。",
+    "label": "phase:integration",
+    "milestone": "Phase2 : 保守機能実装"
+  },
+  {
+    "id": "MS-011",
+    "title": "ログ確認",
+    "body": "## 概要\r\n\r\nログ確認 を実施する。\r\n\r\n## 対応WBS\r\n\r\n- 管理番号: MS-011\r\n- GitHub Label: phase:integration\r\n- Phase: Phase2 : 保守機能実装\r\n\r\n## 作業内容\r\n\r\n- [ ] 詳細内容を整理する\r\n- [ ] 実装または検証を行う\r\n- [ ] 動作確認を行う\r\n- [ ] 必要に応じてドキュメントを更新する\r\n\r\n## 備考\r\n\r\n本Issueは project-plan.md のWBS一覧から生成した。",
+    "label": "phase:integration",
+    "milestone": "Phase2 : 保守機能実装"
+  },
+  {
+    "id": "MS-012",
+    "title": "ヘルスチェック",
+    "body": "## 概要\r\n\r\nヘルスチェック を実施する。\r\n\r\n## 対応WBS\r\n\r\n- 管理番号: MS-012\r\n- GitHub Label: phase:integration\r\n- Phase: Phase2 : 保守機能実装\r\n\r\n## 作業内容\r\n\r\n- [ ] 詳細内容を整理する\r\n- [ ] 実装または検証を行う\r\n- [ ] 動作確認を行う\r\n- [ ] 必要に応じてドキュメントを更新する\r\n\r\n## 備考\r\n\r\n本Issueは project-plan.md のWBS一覧から生成した。",
+    "label": "phase:integration",
+    "milestone": "Phase2 : 保守機能実装"
+  },
+  {
+    "id": "REL-002",
+    "title": "Phase2 リリース作業",
+    "body": "## 概要\r\n\r\nPhase2 リリース作業 を実施する。\r\n\r\n## 対応Phase\r\n\r\n- Phase: Phase2 : 保守機能実装\r\n\r\n## リリース確認\r\n\r\n- [ ] 対象WBSの完了確認\r\n- [ ] 動作確認\r\n- [ ] README更新\r\n- [ ] 設計書更新\r\n- [ ] GitHub Repository更新\r\n- [ ] Zenn記事公開要否の判断\r\n- [ ] YouTube動画公開要否の判断\r\n- [ ] GitHub Release作成要否の判断\r\n- [ ] Milestone完了確認\r\n\r\n## 備考\r\n\r\n公開コンテンツの有無は、フェーズ完了時点で判断する。\r\n\r\n本Issueは project-plan.md のフェーズ締めIssue一覧から生成した。",
+    "label": "phase:release",
+    "milestone": "Phase2 : 保守機能実装"
+  }
+]

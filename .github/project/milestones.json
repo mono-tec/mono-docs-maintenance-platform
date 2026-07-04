@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Phase0 : 設計",
+    "description": "プロジェクトの設計および開発計画を策定する"
+  },
+  {
+    "title": "Phase1 : 基盤構築",
+    "description": "Web保守管理基盤の開発基盤を構築する"
+  },
+  {
+    "title": "Phase2 : 保守機能実装",
+    "description": "保守管理に必要な基本機能を実装する"
+  },
+  {
+    "title": "Phase3 : 拡張基盤構築",
+    "description": "Plugin方式および共通基盤を構築する"
+  },
+  {
+    "title": "Phase4 : 公開環境構築",
+    "description": "公開および運用環境を構築する"
+  }
+]

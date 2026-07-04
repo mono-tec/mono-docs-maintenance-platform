@@ -1,21 +1,30 @@
 {
     "type": "commonjs",
-    "scripts": {
-        "build": "run-s build:* --continue-on-error --print-label",
-        "build:concept-design": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/concept/concept-design.md",
-        "build:basic-specification": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/design/basic-specification.md",
-        "build:project-plan": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/project-plan.md",
-        "build:risk-register": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/risk-register.md",
-        "build:phase0-plan": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/phase0-plan.md",
-        "build:phase1-plan": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/phase1-plan.md",
-        "build:phase2-plan": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/phase2-plan.md",
-        "build:phase3-plan": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/phase3-plan.md",
-        "build:phase4-plan": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/phase4-plan.md",
-        "lint": "run-s lint:* --continue-on-error --print-label",
-        "lint:cspell-all": "npx cspell lint --gitignore --show-context --show-suggestions --dot .",
-        "lint:markdownlint-all": "npx markdownlint-cli2 --config .markdownlint-cli2.jsonc",
-        "lint:textlint-all": "npx textlint README.md docs"
-    },
+  "scripts": {
+    "build": "run-s build:* --continue-on-error --print-label",
+    "build:concept-design": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/concept/concept-design.md",
+    "build:basic-specification": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/design/basic-specification.md",
+    "build:project-plan": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/project-plan.md",
+    "build:risk-register": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/risk-register.md",
+    "build:phase0-plan": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/phase0-plan.md",
+    "build:phase1-plan": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/phase1-plan.md",
+    "build:phase2-plan": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/phase2-plan.md",
+    "build:phase3-plan": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/phase3-plan.md",
+    "build:phase4-plan": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/project-management/phase4-plan.md",
+
+    "build:screen-structure": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/ui/screen-structure.md",
+    "build:ui-policy": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/ui/ui-policy.md",
+    "build:ui-0101": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/ui/ui-0101.md",
+    "build:ui-0102": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/ui/ui-0102.md",
+    "build:ui-0103": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/ui/ui-0103.md",
+    "build:ui-0104": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/ui/ui-0104.md",
+    "build:ui-0105": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/ui/ui-0105.md",
+
+    "lint": "run-s lint:* --continue-on-error --print-label",
+    "lint:cspell-all": "npx cspell lint --gitignore --show-context --show-suggestions --dot .",
+    "lint:markdownlint-all": "npx markdownlint-cli2 --config .markdownlint-cli2.jsonc",
+    "lint:textlint-all": "npx textlint README.md docs"
+  },
     "devDependencies": {
         "@textlint-ja/textlint-rule-no-synonyms": "^1.3.0",
         "cspell-cli": "^9.7.0",

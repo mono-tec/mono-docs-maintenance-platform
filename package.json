@@ -22,6 +22,8 @@
 
     "build:architecture": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/architecture/architecture.md",
 
+    "build:internal": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/internal/internal.md",
+
     "lint": "run-s lint:* --continue-on-error --print-label",
     "lint:cspell-all": "npx cspell lint --gitignore --show-context --show-suggestions --dot .",
     "lint:markdownlint-all": "npx markdownlint-cli2 --config .markdownlint-cli2.jsonc",

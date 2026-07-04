@@ -20,6 +20,8 @@
     "build:ui-0104": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/ui/ui-0104.md",
     "build:ui-0105": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/ui/ui-0105.md",
 
+    "build:architecture": "npx md-to-pdf --config-file ./md-to-pdf-config.js ./docs/architecture/architecture.md",
+
     "lint": "run-s lint:* --continue-on-error --print-label",
     "lint:cspell-all": "npx cspell lint --gitignore --show-context --show-suggestions --dot .",
     "lint:markdownlint-all": "npx markdownlint-cli2 --config .markdownlint-cli2.jsonc",
